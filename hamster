@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>倉鼠飼養指南</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Noto Sans TC", Arial, sans-serif;
+    }
+
+    body {
+        line-height: 1.6;
+        background-color: #f9f9f9;
+        color: #333;
+    }
+
+    header {
+        background: linear-gradient(135deg, #ffb347, #ffcc33);
+        color: white;
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+    }
+
+    header p {
+        font-size: 1.2rem;
+    }
+
+    nav {
+        background: #333;
+        text-align: center;
+        padding: 10px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #ffcc33;
+    }
+
+    section {
+        padding: 60px 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    section h2 {
+        margin-bottom: 20px;
+        color: #ff8c00;
+        border-left: 6px solid #ffb347;
+        padding-left: 10px;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    ul {
+        margin-left: 20px;
+    }
+
+    footer {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    @media (max-width: 768px) {
+        header h1 {
+            font-size: 2rem;
+        }
+
+        nav a {
+            display: inline-block;
+            margin: 8px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐹 倉鼠飼養指南</h1>
+    <p>給新手主人的完整照顧教學</p>
+</header>
+
+<nav>
+    <a href="#environment">飼養環境</a>
+    <a href="#food">飲食指南</a>
+    <a href="#care">日常照顧</a>
+    <a href="#health">健康注意</a>
+</nav>
+
+<section id="environment">
+    <h2>🏠 飼養環境</h2>
+    <div class="card">
+        <ul>
+            <li>選擇通風良好的大空間籠子</li>
+            <li>鋪設木屑或紙棉作為墊材</li>
+            <li>提供滾輪（直徑至少 15cm）</li>
+            <li>放置躲藏屋增加安全感</li>
+            <li>避免陽光直射與高溫環境</li>
+        </ul>
+    </div>
+</section>
+
+<section id="food">
+    <h2>🥕 飲食指南</h2>
+    <div class="card">
+        <ul>
+            <li>主食：專用倉鼠飼料</li>
+            <li>副食：少量蔬菜（紅蘿蔔、花椰菜）</li>
+            <li>零食：葵花子需適量</li>
+            <li>提供乾淨飲水（使用滾珠水壺）</li>
+            <li>避免：巧克力、洋蔥、大蒜</li>
+        </ul>
+    </div>
+</section>
+
+<section id="care">
+    <h2>🧼 日常照顧</h2>
+    <div class="card">
+        <ul>
+            <li>每週清潔籠子 1 次</li>
+            <li>每天更換飲水</li>
+            <li>定期檢查食物是否發霉</li>
+            <li>使用浴沙讓倉鼠自行清潔</li>
+            <li>避免頻繁打擾睡眠（白天為休息時間）</li>
+        </ul>
+    </div>
+</section>
+
+<section id="health">
+    <h2>❤️ 健康注意事項</h2>
+    <div class="card">
+        <ul>
+            <li>精神不振或食慾下降需注意</li>
+            <li>毛髮脫落可能為皮膚問題</li>
+            <li>牙齒過長需提供磨牙用品</li>
+            <li>避免劇烈溫差變化</li>
+            <li>發現異常請盡快就醫</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    © 2026 倉鼠飼養指南 | 用心照顧每一隻小生命 🐹
+</footer>
+
+</body>
+</html>
